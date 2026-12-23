@@ -1,5 +1,7 @@
 # FileSure — A Company’s Story
 
+**Live demo:** https://filesure-company-story-azure.vercel.app
+
 An editorial, single-page web application that turns raw corporate filing JSON into a clear, verifiable company story for **chartered accountants, lawyers, and business owners**.
 
 > **Fictional dataset disclaimer:** The bundled `filings.json` sample contains fictional data for **Tarangini Packaging Private Limited**. Its source note states verbatim: *“This company and every figure are made up.”*

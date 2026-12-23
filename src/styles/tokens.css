@@ -1,0 +1,110 @@
+/*
+ * FileSure — Company Story Design Tokens
+ * Three-layer architecture: Primitive -> Semantic -> Component
+ * Follows the approved warm-paper statutory palette (all text/icon pairs verified WCAG AA >= 4.5:1).
+ */
+
+:root {
+  /* =====================================================================
+     Layer 1: Primitive Tokens
+     ===================================================================== */
+  --palette-paper-50: #F9F9F7;
+  --palette-white: #FFFFFF;
+
+  --palette-slate-100: #F1F5F9;
+  --palette-slate-200: #E2E8F0;
+  --palette-slate-300: #CBD5E1;
+  --palette-slate-500: #64748B;
+  --palette-slate-600: #475569;
+  --palette-slate-800: #1E293B;
+  --palette-slate-900: #111827;
+
+  --palette-navy-50: #EFF6FF;
+  --palette-navy-800: #1E3A8A;
+  --palette-navy-900: #1B365D;
+
+  --palette-teal-700: #0F766E;
+
+  --palette-red-50: #FEF2F2;
+  --palette-red-700: #B91C1C;
+  --palette-red-800: #991B1B;
+
+  --palette-amber-100: #FEF3C7;
+  --palette-amber-700: #B45309;
+  --palette-amber-800: #92400E;
+
+  /* Typography primitives */
+  --font-serif-raw: 'IBM Plex Serif', Georgia, Cambria, 'Times New Roman', serif;
+  --font-sans-raw: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono-raw: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing primitives (4px base grid) */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+
+  /* Radii primitives */
+  --radius-xs: 0.25rem; /* 4px */
+  --radius-sm: 0.375rem;/* 6px */
+
+  /* Motion primitive (restraint-first) */
+  --duration-fast: 150ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* =====================================================================
+     Layer 2: Semantic Tokens
+     ===================================================================== */
+  --color-canvas: var(--palette-paper-50);
+  --color-surface: var(--palette-white);
+  --color-surface-muted: var(--palette-slate-100);
+
+  --color-ink: var(--palette-slate-900);
+  --color-ink-body: var(--palette-slate-800);
+  --color-ink-muted: var(--palette-slate-600);
+
+  --color-brand: var(--palette-navy-900);
+  --color-brand-accent: var(--palette-teal-700);
+  --color-revenue: var(--palette-navy-900);
+  --color-profit: var(--palette-teal-700);
+  --color-loss: var(--palette-red-700);
+
+  --color-warning-bg: var(--palette-amber-100);
+  --color-warning-fg: var(--palette-amber-800);
+  --color-warning-icon: var(--palette-amber-700);
+
+  --color-issue-bg: var(--palette-red-50);
+  --color-issue-fg: var(--palette-red-800);
+
+  --color-info-bg: var(--palette-navy-50);
+  --color-info-fg: var(--palette-navy-800);
+
+  --color-gap-bg: var(--palette-slate-100);
+  --color-gap-fg: var(--palette-slate-600);
+
+  --color-border: var(--palette-slate-200);
+  --color-border-strong: var(--palette-slate-300);
+  --color-control-border: var(--palette-slate-500);
+  --color-focus-ring: var(--palette-navy-900);
+
+  --font-serif: var(--font-serif-raw);
+  --font-sans: var(--font-sans-raw);
+  --font-mono: var(--font-mono-raw);
+
+  /* =====================================================================
+     Layer 3: Component Tokens
+     ===================================================================== */
+  --layout-max-width: 70rem; /* 1120px */
+  --masthead-height: 3.5rem; /* 56px */
+  --masthead-rule-color: var(--color-brand);
+  --drawer-width: 27.5rem;   /* 440px */
+
+  --badge-radius: var(--radius-xs);
+  --panel-radius: var(--radius-sm);
+  --button-radius: var(--radius-xs);
+  --button-border: var(--color-control-border);
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 36" width="264" height="36" role="img" aria-label="FileSure — Company Story">
+  <g transform="translate(0,2)">
+    <rect x="5" y="4" width="5" height="24" rx="1" fill="#1B365D" />
+    <rect x="5" y="4" width="22" height="5" rx="1" fill="#1B365D" />
+    <rect x="5" y="13.5" width="15" height="5" rx="1" fill="#1B365D" />
+    <circle cx="24.5" cy="16" r="2.5" fill="#0F766E" />
+  </g>
+  <text
+    x="38"
+    y="24"
+    font-family="'IBM Plex Sans', system-ui, -apple-system, sans-serif"
+    font-size="19"
+    font-weight="600"
+    letter-spacing="-0.02em"
+    fill="#111827"
+  >FileSure</text>
+  <line x1="124" y1="9" x2="124" y2="27" stroke="#CBD5E1" stroke-width="1" />
+  <text
+    x="136"
+    y="23"
+    font-family="'IBM Plex Sans', system-ui, -apple-system, sans-serif"
+    font-size="14"
+    font-weight="400"
+    fill="#475569"
+  >Company Story</text>
+</svg>
